@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+:root {
+  --color-primary: #F84565;
+  --color-primary-dull: #D73854;
+}
+
+@theme {
+  --color-primary: #F84565;
+  --color-primary-dull: #D73854;
+}
+
+* {
+  font-family: "Outfit", sans-serif;
+  scrollbar-width: thin;
+  scrollbar-color: #787777 #1e1e1e;
+}
+
+body {
+  color: white;
+  background-color: #09090B;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+
+::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+
+@keyframes screenBreath {
+
+  0%,
+  100% {
+    opacity: 0.55;
+    filter: drop-shadow(0 6px 14px rgba(248, 69, 101, 0.28));
+  }
+
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 12px 25px rgba(248, 69, 101, 0.58));
+  }
+}
+
+.animate-screen-breath {
+  animation: screenBreath 3.8s ease-in-out infinite;
+}
